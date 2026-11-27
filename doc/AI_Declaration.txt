@@ -1,0 +1,32 @@
+============================================================
+                 AI USAGE DECLARATION
+============================================================
+
+Name: AZM Zahid Hossain
+Student ID: 22101001
+Assignment: CSE 489 Assignment 2
+Date: 2026-11-8
+
+------------------------------------------------------------
+AI USE
+------------------------------------------------------------
+
+I used AI only for understanding the following two Android
+development questions:
+
+1. "How can I send a text message from one Android activity
+to a custom BroadcastReceiver using an Intent and a custom
+action string?"
+
+2. "How can I get and display the current battery percentage
+in an Android app using Intent.ACTION_BATTERY_CHANGED?"
+
+------------------------------------------------------------
+DECLARATION
+------------------------------------------------------------
+
+I understand the submitted code and can explain or modify it
+if asked.
+
+Signature: AZM Zahid Hossain
+Date: 2026-11-8
